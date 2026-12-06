@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#151515">
+<meta name="description" content="WebNova Iraq - نصمم مواقع إلكترونية احترافية ومتاجر ومنصات رقمية للأعمال.">
+<title>WebNova Iraq | Digital Experiences</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --dark:#151515;
+  --dark2:#202020;
+  --gold:#d9b98b;
+  --cream:#f5f1ea;
+  --muted:#a6a29c;
+}
+* {margin:0;padding:0;box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  background:var(--dark);
+  color:var(--cream);
+  font-family:'Cairo',sans-serif;
+  overflow-x:hidden;
+}
+a {text-decoration:none;color:inherit}
+button {font-family:inherit;cursor:pointer}
+.container {width:min(1120px,90%);margin:auto}
+.gold {color:var(--gold)}
+section {padding:100px 0}
+header {
+  position:sticky;top:0;z-index:100;
+  background:rgba(21,21,21,.93);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid #ffffff12;
+}
+.nav {
+  height:78px;display:flex;align-items:center;
+  justify-content:space-between;
+}
+.logo {
+  font-family:Inter,sans-serif;
+  font-size:27px;font-weight:800;letter-spacing:-1px;
+}
+.logo span {color:var(--gold)}
+.nav-links {display:flex;gap:27px;align-items:center}
+.nav-links a {font-size:13px;color:#ccc;transition:.3s}
+.nav-links a:hover {color:var(--gold)}
+.nav-actions {display:flex;gap:10px;align-items:center}
+.lang {
+  background:transparent;color:var(--gold);
+  border:1px solid #d9b98b66;
+  padding:7px 13px;border-radius:5px;
+}
+.menu-btn {
+  display:none;background:none;border:0;
+  color:white;font-size:25px;
+}
+.hero {
+  min-height:660px;display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  background:radial-gradient(ellipse at 15% 45%,#d9b98b13,transparent 55%);
+}
+.hero-content {max-width:750px;position:relative;z-index:2}
+.eyebrow {
+  color:var(--gold);font-size:12px;
+  letter-spacing:3px;margin-bottom:25px;
+}
+.hero h1 {
+  font-size:clamp(37px,6vw,70px);
+  line-height:1.35;font-weight:800;
+  margin-bottom:22px;
+}
+.hero p {
+  color:#b7b2aa;font-size:16px;
+  line-height:2.1;max-width:590px;
+}
+.hero-buttons {display:flex;gap:13px;flex-wrap:wrap;margin-top:35px}
+.btn {
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:13px 25px;border-radius:4px;
+  font-weight:700;font-size:13px;transition:.3s;
+}
+.btn-gold {background:var(--gold);color:#171717}
+.btn-gold:hover {background:#f0d3a8;transform:translateY(-3px)}
+.btn-outline {border:1px solid #ffffff45;color:white}
+.btn-outline:hover {border-color:var(--gold);color:var(--gold)}
+.hero-note {
+  margin-top:65px;color:#888;font-size:11px;
+  letter-spacing:2px;
+}
+.hero-glow {
+  position:absolute;width:430px;height:430px;
+  border:1px solid #d9b98b20;border-radius:50%;
+  left:-160px;top:100px;
+  box-shadow:0 0 100px #d9b98b0c;
+}
+.section-label {
+  color:var(--gold);font-size:12px;
+  letter-spacing:3px;margin-bottom:12px;
+}
+.section-title {font-size:clamp(28px,4vw,43px);margin-bottom:15px}
+.section-desc {color:var(--muted);line-height:2;font-size:14px}
+.section-head {margin-bottom:45px}
+.projects {background:#1b1b1b}
+.project-grid {
+  display:grid;grid-template-columns:repeat(2,1fr);gap:25px;
+}
+.project-card {
+  background:#242424;border:1px solid #ffffff10;
+  overflow:hidden;border-radius:7px;
+  transition:.35s;
+}
+.project-card:hover {
+  transform:translateY(-7px);
+  border-color:#d9b98b65;
+}
+.project-visual {
+  height:245px;position:relative;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+}
+.project-visual img {
+  width:100%;height:100%;object-fit:cover;
+  transition:.5s;
+}
+.project-card:hover .project-visual img {transform:scale(1.05)}
+.project-number {
+  position:absolute;top:15px;inset-inline-start:15px;
+  background:#151515cc;color:var(--gold);
+  padding:5px 12px;font:12px Inter;
+}
+.project-info {padding:24px}
+.project-info h3 {font-size:23px;margin-bottom:5px}
+.project-type {color:var(--gold);font-size:11px;letter-spacing:1px}
+.project-info p {color:#aaa;font-size:13px;line-height:2;margin:14px 0 20px}
+.project-links {display:flex;gap:10px;flex-wrap:wrap}
+.project-links a {
+  padding:9px 15px;border:1px solid #ffffff2b;
+  font-size:12px;border-radius:3px;transition:.3s;
+}
+.project-links a:hover {background:var(--gold);color:#151515}
+.services-grid {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  margin-top:40px;
+}
+.service {
+  padding:27px;background:#202020;
+  border:1px solid #ffffff10;border-radius:5px;
+  transition:.3s;
+}
+.service:hover {border-color:#d9b98b70}
+.service-icon {font-size:27px;margin-bottom:20px}
+.service h3 {font-size:17px;margin-bottom:10px}
+.service p {font-size:12px;color:#aaa;line-height:2}
+.about {
+  background:var(--cream);color:#222;
+}
+.about .section-desc {color:#666}
+.about-grid {
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:65px;align-items:center;
+}
+.about-mark {
+  background:#191919;color:var(--gold);
+  min-height:300px;display:flex;
+  align-items:center;justify-content:center;
+  font:800 65px Inter;letter-spacing:-4px;
+}
+.about-mark span {color:white}
+.about-points {display:grid;gap:15px;margin-top:28px}
+.about-point {display:flex;gap:12px;align-items:center;font-size:13px}
+.about-point b {color:#a77c43}
+.contact {text-align:center}
+.contact-box {
+  border:1px solid #d9b98b50;
+  padding:65px 20px;border-radius:7px;
+  background:radial-gradient(ellipse at center,#d9b98b12,transparent 70%);
+}
+.contact-box h2 {font-size:clamp(29px,5vw,48px);margin-bottom:15px}
+.contact-box p {color:#aaa;font-size:14px;line-height:2}
+.contact-actions {
+  display:flex;justify-content:center;
+  gap:12px;flex-wrap:wrap;margin-top:30px;
+}
+footer {
+  border-top:1px solid #ffffff15;
+  padding:27px 0;color:#888;font-size:12px;
+}
+.footer-inner {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;flex-wrap:wrap;
+}
+.footer-social {display:flex;gap:20px}
+.footer-social a:hover {color:var(--gold)}
+.reveal {
+  opacity:0;transform:translateY(25px);
+  transition:opacity .7s,transform .7s;
+}
+.reveal.visible {opacity:1;transform:translateY(0)}
+[dir="ltr"] body {font-family:Inter,sans-serif}
+@media(max-width:760px) {
+  .nav {height:68px}
+  .nav-links {
+    display:none;position:absolute;top:68px;
+    right:0;width:100%;background:#1c1c1c;
+    padding:22px;flex-direction:column;gap:20px;
+  }
+  .nav-links.open {display:flex}
+  .menu-btn {display:block}
+  .hero {min-height:590px}
+  .hero h1 {font-size:40px}
+  section {padding:75px 0}
+  .project-grid,.about-grid {grid-template-columns:1fr}
+  .services-grid {grid-template-columns:1fr 1fr}
+  .about-grid {gap:30px}
+  .project-visual {height:205px}
+}
+@media(max-width:420px) {
+  .services-grid {grid-template-columns:1fr}
+  .hero h1 {font-size:34px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">WEB<span>NOVA</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="#projects" data-ar="أعمالنا" data-en="Projects">أعمالنا</a>
+      <a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+      <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+      <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang" id="langBtn">EN</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-content reveal">
+      <div class="eyebrow" data-ar="استوديو التصميم والتطوير الرقمي" data-en="DIGITAL DESIGN & DEVELOPMENT STUDIO">
+        استوديو التصميم والتطوير الرقمي
+      </div>
+      <h1 data-ar="نحوّل أفكارك إلى <span class='gold'>تجارب رقمية</span> مميزة." data-en="Turning Ideas Into <span class='gold'>Digital Experiences</span>.">
+        نحوّل أفكارك إلى <span class="gold">تجارب رقمية</span> مميزة.
+      </h1>
+      <p data-ar="نصمم ونطور مواقع إلكترونية عصرية تساعد مشروعك على بناء حضور رقمي احترافي والوصول إلى عملائك بطريقة مختلفة." data-en="We design and develop modern websites that help your business build a professional digital presence and connect with customers.">
+        نصمم ونطور مواقع إلكترونية عصرية تساعد مشروعك على بناء حضور رقمي احترافي والوصول إلى عملائك بطريقة مختلفة.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-gold" data-ar="اكتشف أعمالنا ↙" data-en="Explore Our Work ↙">اكتشف أعمالنا ↙</a>
+        <a href="https://wa.me/9647886445017" class="btn btn-outline" target="_blank" data-ar="ابدأ مشروعك معنا" data-en="Start Your Project">ابدأ مشروعك معنا</a>
+      </div>
+      <div class="hero-note">WEB DESIGN &nbsp; · &nbsp; DEVELOPMENT &nbsp; · &nbsp; DIGITAL SOLUTIONS</div>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-label" data-ar="معرض أعمالنا" data-en="OUR PORTFOLIO">معرض أعمالنا</div>
+      <h2 class="section-title" data-ar="مشاريع نفخر بها." data-en="Selected Projects.">مشاريع نفخر بها.</h2>
+      <p class="section-desc" data-ar="مجموعة من التجارب الرقمية التي صممناها لتلبية احتياجات أعمال مختلفة." data-en="A collection of digital experiences designed for different business needs.">
+        مجموعة من التجارب الرقمية التي صممناها لتلبية احتياجات أعمال مختلفة.
+      </p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card reveal">
+        <div class="project-visual">
+          <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=900" alt="Fashion Hub" loading="lazy">
+          <span class="project-number">01 / 04</span>
+        </div>
+        <div class="project-info">
+          <div class="project-type">E-COMMERCE PLATFORM</div>
+          <h3>Fashion Hub</h3>
+          <p data-ar="منصة إلكترونية عصرية لعرض الأزياء والمنتجات وتسهيل تجربة التسوق." data-en="A modern online platform for fashion products and a seamless shopping experience.">منصة إلكترونية عصرية لعرض الأزياء والمنتجات وتسهيل تجربة التسوق.</p>
+          <div class="project-links">
+            <a href="https://fashion-hub-4awg.netlify.app/" target="_blank" data-ar="معاينة الموقع ↗" data-en="Live Preview ↗">معاينة الموقع ↗</a>
+            <a href="https://wa.me/9647886445017?text=أرغب%20بموقع%20متجر%20إلكتروني" target="_blank" data-ar="اطلب موقعاً مشابهاً" data-en="Request Similar">اطلب موقعاً مشابهاً</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900" alt="CloudMenu" loading="lazy">
+          <span class="project-number">02 / 04</span>
+        </div>
+        <div class="project-info">
+          <div class="project-type">DIGITAL RESTAURANT MENU</div>
+          <h3>CloudMenu</h3>
+          <p data-ar="منيو رقمي للمطاعم يقدم تجربة سهلة لاستعراض الأطباق والطلبات." data-en="A digital restaurant menu for browsing dishes and placing orders.">منيو رقمي للمطاعم يقدم تجربة سهلة لاستعراض الأطباق والطلبات.</p>
+          <div class="project-links">
+            <a href="https://cloudmenu-sandy.vercel.app/menu/aliali" target="_blank" data-ar="معاينة الموقع ↗" data-en="Live Preview ↗">معاينة الموقع ↗</a>
+            <a href="https://wa.me/9647886445017?text=أرغب%20بمنيو%20إلكتروني" target="_blank" data-ar="اطلب موقعاً مشابهاً" data-en="Request Similar">اطلب موقعاً مشابهاً</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900" alt="Smartline" loading="lazy">
+          <span class="project-number">03 / 04</span>
+        </div>
+        <div class="project-info">
+          <div class="project-type">BUSINESS WEBSITE</div>
+          <h3>Smartline</h3>
+          <p data-ar="واجهة رقمية للأعمال تجمع بين التصميم الحديث وسهولة الاستخدام." data-en="A business website combining modern design and usability.">واجهة رقمية للأعمال تجمع بين التصميم الحديث وسهولة الاستخدام.</p>
+          <div class="project-links">
+            <a href="https://smartlinem.vercel.app/" target="_blank" data-ar="معاينة الموقع ↗" data-en="Live Preview ↗">معاينة الموقع ↗</a>
+            <a href="https://wa.me/9647886445017?text=أرغب%20بموقع%20للأعمال" target="_blank" data-ar="اطلب موقعاً مشابهاً" data-en="Request Similar">اطلب موقعاً مشابهاً</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900" alt="MENU" loading="lazy">
+          <span class="project-number">04 / 04</span>
+        </div>
+        <div class="project-info">
+          <div class="project-type">RESTAURANT MANAGEMENT</div>
+          <h3>MENU</h3>
+          <p data-ar="حل رقمي للمطاعم لعرض المنتجات وإدارة الطلبات وتجربة العملاء." data-en="A digital restaurant solution for menus, orders and customer experience.">حل رقمي للمطاعم لعرض المنتجات وإدارة الطلبات وتجربة العملاء.</p>
+          <div class="project-links">
+            <a href="https://menu-9sej.netlify.app/" target="_blank" data-ar="معاينة الموقع ↗" data-en="Live Preview ↗">معاينة الموقع ↗</a>
+            <a href="https://wa.me/9647886445017?text=أرغب%20بموقع%20للمطعم" target="_blank" data-ar="اطلب موقعاً مشابهاً" data-en="Request Similar">اطلب موقعاً مشابهاً</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-label" data-ar="ماذا نقدم؟" data-en="WHAT WE DO">ماذا نقدم؟</div>
+      <h2 class="section-title" data-ar="حلول رقمية لأعمالك." data-en="Digital Solutions For Your Business.">حلول رقمية لأعمالك.</h2>
+      <p class="section-desc" data-ar="نساعدك على تحويل مشروعك إلى تجربة رقمية متكاملة." data-en="We help transform your business into a complete digital experience.">نساعدك على تحويل مشروعك إلى تجربة رقمية متكاملة.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service reveal">
+        <div class="service-icon">✳</div>
+        <h3 data-ar="تصميم المواقع" data-en="Website Design">تصميم المواقع</h3>
+        <p data-ar="مواقع احترافية تعكس هوية مشروعك وتمنح عملاءك تجربة مميزة." data-en="Professional websites that reflect your brand identity.">مواقع احترافية تعكس هوية مشروعك وتمنح عملاءك تجربة مميزة.</p>
+      </div>
+      <div class="service reveal">
+        <div class="service-icon">◇</div>
+        <h3 data-ar="المتاجر الإلكترونية" data-en="E-commerce">المتاجر الإلكترونية</h3>
+        <p data-ar="منصات بيع إلكترونية لعرض المنتجات واستقبال طلبات العملاء." data-en="Online stores to showcase products and receive orders.">منصات بيع إلكترونية لعرض المنتجات واستقبال طلبات العملاء.</p>
+      </div>
+      <div class="service reveal">
+        <div class="service-icon">⌘</div>
+        <h3 data-ar="المنيو الإلكتروني" data-en="Digital Menus">المنيو الإلكتروني</h3>
+        <p data-ar="حلول رقمية حديثة للمطاعم والكافيهات." data-en="Modern digital menu solutions for restaurants and cafes.">حلول رقمية حديثة للمطاعم والكافيهات.</p>
+      </div>
+      <div class="service reveal">
+        <div class="service-icon">▦</div>
+        <h3 data-ar="منصات إدارة الأعمال" data-en="Business Platforms">منصات إدارة الأعمال</h3>
+        <p data-ar="منصات مخصصة لتنظيم وإدارة العمليات الرقمية." data-en="Custom platforms to organize digital business operations.">منصات مخصصة لتنظيم وإدارة العمليات الرقمية.</p>
+      </div>
+      <div class="service reveal">
+        <div class="service-icon">✧</div>
+        <h3 data-ar="تطوير حسب الطلب" data-en="Custom Development">تطوير حسب الطلب</h3>
+        <p data-ar="نحول فكرتك الخاصة إلى موقع أو منصة رقمية." data-en="We turn your unique idea into a digital product.">نحول فكرتك الخاصة إلى موقع أو منصة رقمية.</p>
+      </div>
+      <div class="service reveal">
+        <div class="service-icon">◎</div>
+        <h3 data-ar="تجربة المستخدم" data-en="User Experience">تجربة المستخدم</h3>
+        <p data-ar="واجهات سهلة وعصرية تساعد عملاءك على الوصول لما يريدون." data-en="Modern, intuitive interfaces for your customers.">واجهات سهلة وعصرية تساعد عملاءك على الوصول لما يريدون.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-mark reveal">WEB<span>NOVA</span></div>
+    <div class="reveal">
+      <div class="section-label" data-ar="من نحن" data-en="WHO WE ARE">من نحن</div>
+      <h2 class="section-title" data-ar="أفكارك تستحق حضوراً رقمياً أقوى." data-en="Your Ideas Deserve A Stronger Digital Presence.">أفكارك تستحق حضوراً رقمياً أقوى.</h2>
+      <p class="section-desc" data-ar="WebNova فريق يهتم بتصميم وتطوير الحلول الرقمية، ونؤمن بأن الموقع الإلكتروني ليس مجرد صفحة على الإنترنت، بل واجهة تعكس قيمة مشروعك وتساعده على النمو." data-en="WebNova focuses on creating digital solutions. We believe a website is more than a page online; it represents your business and helps it grow.">
+        WebNova فريق يهتم بتصميم وتطوير الحلول الرقمية، ونؤمن بأن الموقع الإلكتروني ليس مجرد صفحة على الإنترنت، بل واجهة تعكس قيمة مشروعك وتساعده على النمو.
+      </p>
+      <div class="about-points">
+        <div class="about-point"><b>✦</b><span data-ar="تصاميم عصرية ومدروسة" data-en="Modern and thoughtful designs">تصاميم عصرية ومدروسة</span></div>
+        <div class="about-point"><b>✦</b><span data-ar="متوافق مع جميع الأجهزة" data-en="Responsive on all devices">متوافق مع جميع الأجهزة</span></div>
+        <div class="about-point"><b>✦</b><span data-ar="حلول تناسب احتياجات مشروعك" data-en="Solutions tailored to your business">حلول تناسب احتياجات مشروعك</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-box reveal">
+      <div class="section-label" data-ar="لنبدأ معاً" data-en="LET'S CONNECT">لنبدأ معاً</div>
+      <h2 data-ar="لديك فكرة؟<br><span class='gold'>لنحولها إلى واقع.</span>" data-en="Have An Idea?<br><span class='gold'>Let's Build It.</span>">
+        لديك فكرة؟<br><span class="gold">لنحولها إلى واقع.</span>
+      </h2>
+      <p data-ar="تواصل معنا اليوم وابدأ رحلتك الرقمية مع WebNova." data-en="Contact us today and start your digital journey with WebNova.">تواصل معنا اليوم وابدأ رحلتك الرقمية مع WebNova.</p>
+      <div class="contact-actions">
+        <a class="btn btn-gold" href="https://wa.me/9647886445017?text=مرحباً%20WebNova،%20أرغب%20بالاستفسار%20عن%20تصميم%20موقع%20إلكتروني" target="_blank" data-ar="تواصل عبر WhatsApp ↗" data-en="WhatsApp Us ↗">تواصل عبر WhatsApp ↗</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/webnova.iq/" target="_blank">Instagram ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <a class="logo" href="#home">WEB<span>NOVA</span></a>
+    <span>© 2026 WebNova Iraq. All rights reserved.</span>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/webnova.iq/" target="_blank">Instagram</a>
+      <a href="https://wa.me/9647886445017" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const langBtn = document.getElementById('langBtn');
+const navLinks = document.getElementById('navLinks');
+const menuBtn = document.getElementById('menuBtn');
+
+let currentLang = 'ar';
+
+langBtn.addEventListener('click', () => {
+  currentLang = currentLang === 'ar' ? 'en' : 'ar';
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+  langBtn.textContent = currentLang === 'ar' ? 'EN' : 'AR';
+
+  document.querySelectorAll('[data-ar]').forEach(el => {
+    el.innerHTML = el.dataset[currentLang];
+  });
+});
+
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
